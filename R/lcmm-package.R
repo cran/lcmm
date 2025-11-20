@@ -41,7 +41,7 @@
 #' @author Cecile Proust-Lima, Viviane Philipps, Amadou Diakite and Benoit
 #' Liquet
 #' 
-#' \email{cecile.proust-lima@@inserm.fr}
+#' \email{cecile.proust-lima@@u-bordeaux.fr}
 #' @references
 #' 
 #' Proust-Lima C, Philipps V, Liquet B (2017). Estimation of Extended Mixed 
@@ -102,7 +102,7 @@
 #' @keywords package
 #' @importFrom graphics axis hist lines matlines matplot mtext par plot points segments polygon
 #' @importFrom grDevices rainbow rgb col2rgb n2mfrow
-#' @importFrom stats as.formula formula get_all_vars integrate median model.frame model.matrix na.fail na.omit na.pass pchisq pnorm qnorm quantile rnorm sd terms residuals vcov fitted coef update reformulate cov2cor simulate rbinom runif uniroot rweibull
+#' @importFrom stats as.formula formula get_all_vars integrate median model.frame model.matrix na.fail na.omit na.pass pchisq pnorm qnorm quantile rnorm sd terms residuals vcov fitted coef update reformulate cov2cor simulate rbinom runif uniroot rweibull delete.response na.action
 #' @importFrom survival Surv untangle.specials
 #' @importFrom mvtnorm rmvnorm
 #' @importFrom spacefillr generate_sobol_owen_set
